@@ -25,14 +25,14 @@ Perfect for use with the **AFTVnews Downloader** app on Fire TV and Android TV d
 
 ## 📦 Installation
 
-1.  **Clone or download** the script to your server (e.g., `/root/plezy.sh`).
+1.  **Clone or download** the script to your server (e.g., `/root/graiad.sh`).
 2.  **Make it executable:**
     ```bash
-    chmod +x /root/plezy.sh
+    chmod +x /root/graiad.sh
     ```
 3.  **Configure the variables** at the top of the script:
     * `REPO`: The `owner/name` of the GitHub repository.
-    * `WEB_ROOT`: Where your web server hosts files (e.g., `/var/www/html/plezy`).
+    * `WEB_ROOT`: Where your web server hosts files (e.g., `/var/www/html/graiad`).
     * `SHORTCODE`: Your AFTVnews Downloader shortcode (e.g., `9982861`).
     * `PUSH_TOKEN` / `PUSH_USER`: Your Pushover credentials.
 
